@@ -1,0 +1,218 @@
+{
+  "categories": [
+    {
+      "id": "1",
+      "name": "Appetizers"
+    },
+    {
+      "id": "2",
+      "name": "Main Courses"
+    },
+    {
+      "id": "3",
+      "name": "Burgers"
+    },
+    {
+      "id": "4",
+      "name": "Pizza"
+    },
+    {
+      "id": "5",
+      "name": "Salads"
+    },
+    {
+      "id": "6",
+      "name": "Desserts"
+    },
+    {
+      "id": "7",
+      "name": "Drinks"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Garlic Bread",
+      "price": 45,
+      "categoryId": 1,
+      "count": 0,
+      "isInCart": false
+    },
+    {
+      "id": "2",
+      "name": "French Fries3",
+      "price": 35,
+      "categoryId": 1,
+      "count": 0,
+      "isInCart": false
+    },
+    {
+      "id": "3",
+      "name": "Mozzarella Sticks",
+      "price": 65,
+      "categoryId": 1,
+      "count": 0,
+      "isInCart": false
+    },
+    {
+      "id": "4",
+      "name": "Onion Rings",
+      "price": 55,
+      "categoryId": 1,
+      "count": 0,
+      "isInCart": false
+    },
+    {
+      "id": "5",
+      "name": "Grilled Chicken",
+      "price": 180,
+      "categoryId": 2,
+      "count": 0,
+      "isInCart": false
+    },
+    {
+      "id": "6",
+      "name": "Beef Steak",
+      "price": 280,
+      "categoryId": 2,
+      "count": 0,
+      "isInCart": false
+    },
+    {
+      "id": "7",
+      "name": "Chicken Alfredo",
+      "price": 140,
+      "categoryId": 2,
+      "count": 0,
+      "isInCart": false
+    },
+    {
+      "id": "8",
+      "name": "Mix Grill",
+      "price": 320,
+      "categoryId": 2,
+      "count": 0,
+      "isInCart": false
+    },
+    {
+      "id": "9",
+      "name": "Classic Burger",
+      "price": 110,
+      "categoryId": 3,
+      "count": 0,
+      "isInCart": false
+    },
+    {
+      "id": "10",
+      "name": "Big Jack Burger",
+      "price": 165,
+      "categoryId": 3,
+      "count": 0,
+      "isInCart": false
+    },
+    {
+      "id": "11",
+      "name": "Zinger Sandwich",
+      "price": 120,
+      "categoryId": 3,
+      "count": 0,
+      "isInCart": false
+    },
+    {
+      "id": "12",
+      "name": "Margherita Pizza",
+      "price": 130,
+      "categoryId": 4,
+      "count": 0,
+      "isInCart": false
+    },
+    {
+      "id": "13",
+      "name": "Pepperoni Pizza",
+      "price": 170,
+      "categoryId": 4,
+      "count": 0,
+      "isInCart": false
+    },
+    {
+      "id": "14",
+      "name": "BBQ Chicken Pizza",
+      "price": 185,
+      "categoryId": 4,
+      "count": 0,
+      "isInCart": false
+    },
+    {
+      "id": "15",
+      "name": "Caesar Salad",
+      "price": 85,
+      "categoryId": 5,
+      "count": 0,
+      "isInCart": false
+    },
+    {
+      "id": "16",
+      "name": "Greek Salad",
+      "price": 75,
+      "categoryId": 5,
+      "count": 0,
+      "isInCart": false
+    },
+    {
+      "id": "17",
+      "name": "Chocolate Cake",
+      "price": 75,
+      "categoryId": 6,
+      "count": 0,
+      "isInCart": false
+    },
+    {
+      "id": "18",
+      "name": "Cheesecake",
+      "price": 90,
+      "categoryId": 6,
+      "count": 0,
+      "isInCart": false
+    },
+    {
+      "id": "19",
+      "name": "Molten Cake",
+      "price": 105,
+      "categoryId": 6,
+      "count": 0,
+      "isInCart": false
+    },
+    {
+      "id": "20",
+      "name": "Fresh Orange Juice",
+      "price": 55,
+      "categoryId": 7,
+      "count": 0,
+      "isInCart": false
+    },
+    {
+      "id": "21",
+      "name": "Lemon Mint",
+      "price": 50,
+      "categoryId": 7,
+      "count": 0,
+      "isInCart": false
+    },
+    {
+      "id": "22",
+      "name": "Pepsi",
+      "price": 25,
+      "categoryId": 7,
+      "count": 0,
+      "isInCart": false
+    },
+    {
+      "id": "23",
+      "name": "Mineral Water",
+      "price": 15,
+      "categoryId": 7,
+      "count": 0,
+      "isInCart": false
+    }
+  ]
+}
